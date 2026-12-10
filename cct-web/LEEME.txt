@@ -1,0 +1,14 @@
+Página web - Centro de Convenciones de Torreón (CCT)
+
+Archivos:
+  index.html      estructura de la página
+  css/styles.css  estilos (CSS puro, responsivo para escritorio y celular)
+  js/main.js      funciones: filtros, ventanas de detalle, formularios, contador
+  assets/         imágenes (logo, fachada, espacios, carteles, mapa)
+
+Subir a Netlify:
+  1. Entra a https://app.netlify.com/drop
+  2. Arrastra la carpeta cct-web completa (o este ZIP descomprimido)
+  3. Netlify te da un link público al instante
+
+Nota: los formularios muestran un resumen pero aún no envían correos.

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centro de Convenciones de Torreón</title>
+<meta name="claude:search" content="Sitio web funcional del Centro de Convenciones de Torreón (CCT): hero con la fachada, espacios filtrables, cartelera de próximos eventos, banner de ventajas y mapa de ubicación. Se puede filtrar espacios, ver detalles en ventanas, pedir una cotización y agendar un recorrido. Diseño limpio azul y marino, responsivo para móvil y escritorio. Landing page de recinto de eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Red+Hat+Mono:wght@700&family=Wix+Madefor+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header id="top"><div class="wrap hd">
+ <a class="logo" href="#top" aria-label="CCT inicio"><img src="assets/logo.png" alt="CCT"></a>
+ <nav aria-label="Navegación principal"><a class="l" href="#espacios">Espacios</a><a class="l" href="#eventos">Eventos</a><button class="pill primary sm" data-open="cotizar">Cotizar</button></nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+ <span class="chip"><svg class="only-d" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><i class="only-m"></i><span class="only-d">Recinto oficial de convención, expo-feria</span><span class="only-m">Recinto oficial en Torreón, Coahuila</span></span>
+ <h1>Tu próximo evento está aquí</h1>
+ <p><span class="only-d">Transforma el lugar donde tus ideas se convierten en grandes experiencias y donde cada evento encuentra su espacio ideal.</span><span class="only-m">Descubre el lugar donde las ideas se transforman en grandes experiencias. Desde congresos y exposiciones hasta espectáculos de talla mundial.</span></p>
+ <div class="facade"><img src="assets/fachada.png" alt="Fachada principal del Centro de Convenciones de Torreón (CCT)"></div>
+</section>
+
+<section class="wrap sec" id="espacios">
+ <div class="shead">
+  <div><h2 class="t">Nuestros Espacios</h2><p class="sub"><span class="only-d">Soluciones de primer nivel en La Laguna</span><span class="only-m">Instalaciones de primer nivel en La Laguna</span></p></div>
+  <div class="filters" role="group" aria-label="Filtrar espacios">
+   <button class="pill f" data-f="todos" aria-pressed="true">Todos</button>
+   <button class="pill f" data-f="interior" aria-pressed="false">Interiores</button>
+   <button class="pill f" data-f="exterior" aria-pressed="false">Al Aire Libre / Jardín</button>
+  </div>
+ </div>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section class="wrap sec" id="eventos">
+ <div class="shead" style="margin-bottom:32px"><div><h2 class="t">Próximos Eventos</h2><p class="sub">Cartelera y eventos confirmados en el CCT</p></div></div>
+ <div class="evs" id="evs"></div>
+</section>
+
+<div class="wrap"><section class="ban" aria-labelledby="ban-t">
+ <div class="row">
+  <div><div class="eb"><span class="only-d">Tecnología e infraestructura</span><span class="only-m">Ventajas estratégicas</span></div><h2 id="ban-t">Conectividad, Vanguardia y Servicio</h2></div>
+  <button class="pill wbtn only-d" data-open="recorrido">Agendar un Recorrido Virtual <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+ </div>
+ <div class="mets" id="mets">
+  <div><b data-n="15" data-s=" min">15 min</b><span>Al aeropuerto</span></div>
+  <div><b data-n="500">500</b><span>Cajones de estacionamiento</span></div>
+  <div><b data-n="100" data-s="%">100%</b><span>Cobertura climatizada</span></div>
+ </div>
+ <button class="pill wbtn only-m" data-open="recorrido">Agendar un Recorrido Guiado <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</section></div>
+
+<section class="wrap loc" id="ubicacion">
+ <h2 class="t">Ubicación Estratégica</h2>
+ <p class="sub">Calz. Gral. Martín Merino esq. Calle de Urrea, 27227 Torreón, Coah.</p>
+ <a class="map" href="https://www.google.com/maps/search/?api=1&query=Centro+de+Convenciones+de+Torre%C3%B3n" target="_blank" rel="noopener"><img src="assets/mapa.png" alt="Mapa de ubicación del Centro de Convenciones de Torreón"></a>
+ <div class="mapbtn"><div class="dbtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ef4444" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Abrir en <a href="https://www.google.com/maps/search/?api=1&query=Centro+de+Convenciones+de+Torre%C3%B3n" target="_blank" rel="noopener">Google Maps</a><em>|</em><a href="https://maps.apple.com/?q=Centro+de+Convenciones+de+Torre%C3%B3n" target="_blank" rel="noopener">Apple Maps</a></div></div>
+</section>
+</main>
+
+<footer>
+ <a class="pill up" href="#top"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Volver arriba</a>
+ <span>Calz. Gral. Martín Merino esq. Calle de Urrea, 27227 Torreón, Coah.</span>
+ <small>© 2026 Centro de Convenciones de Torreón (CCT). Todos los derechos reservados.</small>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t"><button class="x" aria-label="Cerrar" data-close>×</button><div class="dl" id="dlgc"></div></dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
